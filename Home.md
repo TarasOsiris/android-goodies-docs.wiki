@@ -3,4 +3,4 @@ Android Goodies is a collection of Android native methods that allow you to do d
 The plugin is in active development and new things will be added frequently.
 
 Contents:
-* [Maps](https://github.com/TarasOsiris/android-goodies-docs/wiki/Open-Maps)
+* [Opening Maps](https://github.com/TarasOsiris/android-goodies-docs/wiki/Open-Maps)
