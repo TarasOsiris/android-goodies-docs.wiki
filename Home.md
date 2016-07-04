@@ -6,3 +6,5 @@ Contents:
 
 1. [Default Dialogs](https://github.com/TarasOsiris/android-goodies-docs/wiki/Open-Maps)
 
+2. [Time and Date Pickers](https://github.com/TarasOsiris/android-goodies-docs/wiki/2.-Time-and-Date-Pickers)
+
