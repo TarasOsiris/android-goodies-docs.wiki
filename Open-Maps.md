@@ -4,6 +4,8 @@ Android Goodies provides simple and easy interface to [open a map application us
 
 ### Open location with zoom level
 
+Show the map at the given longitude and latitude at a certain zoom level. A zoom level of 1 shows the whole Earth, centered at the given lat,lng. The highest (closest) zoom level is 23.
+
 Example:
 
 ```cs
