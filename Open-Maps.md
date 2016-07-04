@@ -12,7 +12,7 @@ AndroidGoodiesMisc.OpenMapLocation(47.6f, -122.3f, 9);
 
 Result:
 
-![Open map location with zoom](https://raw.githubusercontent.com/TarasOsiris/android-goodies-docs/master/images/map_location_zoom.png)
+<img src="https://raw.githubusercontent.com/TarasOsiris/android-goodies-docs/master/images/map_location_zoom.png" width="320" height="569">
 
 ### Open location with label
 
