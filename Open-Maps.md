@@ -18,9 +18,8 @@ Result:
 
 ### Open location with label
 
-![Open map location with label](https://raw.githubusercontent.com/TarasOsiris/android-goodies-docs/master/images/map_address.png)
-
+<img src="https://raw.githubusercontent.com/TarasOsiris/android-goodies-docs/master/images/map_address.png" width="320" height="569">
 
 ### Open location with address
 
-![Open map location with address](https://raw.githubusercontent.com/TarasOsiris/android-goodies-docs/master/images/map_label.png)
+<img src="https://raw.githubusercontent.com/TarasOsiris/android-goodies-docs/master/images/map_label.png" width="320" height="569">
