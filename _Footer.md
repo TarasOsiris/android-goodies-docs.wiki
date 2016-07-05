@@ -1,1 +1,1 @@
-[Home Page]()
+[Home Page](https://github.com/TarasOsiris/android-goodies-docs/wiki)
