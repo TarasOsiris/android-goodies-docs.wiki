@@ -9,17 +9,23 @@ The plugin is in active development and new things will be added frequently.
 * Not a single .jar file in project
 * Clean and flexible API
 
-## Contents
+## Supported Features:
 
 1. [Default Dialogs](https://github.com/TarasOsiris/android-goodies-docs/wiki/Open-Maps)
 
 2. [Time and Date Pickers](https://github.com/TarasOsiris/android-goodies-docs/wiki/2.-Time-and-Date-Pickers)
 
-3.
+3. [Native Share](https://github.com/TarasOsiris/android-goodies-docs/wiki/3.-Native-Share)
 
-4.
+4. [Opening Maps](https://github.com/TarasOsiris/android-goodies-docs/wiki/4.-Open-Maps)
 
-5.
+5. [Other useful things](https://github.com/TarasOsiris/android-goodies-docs/wiki/5.-Other-useful-methods)
 
 
 ## Running the demo scene
+
+To build and run the demo scene just connect your Android device switch target platform to Android in Unity build settings and run the example scene on device or emulator. No extra setup is required.
+
+You will see the menu like this on device where you can start testing:
+
+<img src="https://raw.githubusercontent.com/TarasOsiris/android-goodies-docs/master/images/toast.png" width="320" height="569">
