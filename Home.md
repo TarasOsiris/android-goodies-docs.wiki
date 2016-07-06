@@ -1,13 +1,8 @@
 # Android Goodies Documentation
 
-[Android Goodies](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=popularity/query=publisher:17890) is a collection of Android native methods that allow you to do different things like showing native dialogs or opening a certain location on the map.
+[Android Goodies](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=popularity/query=publisher:17890) is a collection of Android native methods that allow you to do different things like showing native dialogs, opening a certain location on the map sharing text and many more.
 
-The plugin is in active development and new things will be added.
-
-## Advantages
-
-* Not a single .jar file in project
-* Clean and flexible API
+The plugin is in active development and new things will be added. Please [contact us]() if you have any questions or requests)
 
 ## Supported Features:
 
@@ -20,6 +15,11 @@ The plugin is in active development and new things will be added.
 4. [Opening Maps](https://github.com/TarasOsiris/android-goodies-docs/wiki/4.-Open-Maps)
 
 5. [Other useful things](https://github.com/TarasOsiris/android-goodies-docs/wiki/5.-Other-useful-methods)
+
+## Advantages
+
+* Not a single .jar file in project
+* Clean and flexible API
 
 
 ## Running the demo scene
