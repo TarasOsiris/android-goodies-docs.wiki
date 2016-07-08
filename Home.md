@@ -21,7 +21,8 @@ The plugin is in active development and new things will be added. Please [contac
 * Not a single .jar file in project
 * Clean and flexible API
 * No overriding of Unity default activity
-
+* Full source code included
+* Well-written docs
 
 ## Running the demo scene
 
