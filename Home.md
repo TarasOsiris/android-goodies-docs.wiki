@@ -8,7 +8,7 @@ The plugin is in active development and new things will be added. Please [contac
 
 ## Supported Features:
 
-1. [Default Dialogs](https://github.com/TarasOsiris/android-goodies-docs/wiki/Open-Maps)
+1. [Default Dialogs](https://github.com/TarasOsiris/android-goodies-docs/wiki/1.-Default-Dialogs)
 
 2. [Time and Date Pickers](https://github.com/TarasOsiris/android-goodies-docs/wiki/2.-Time-and-Date-Pickers)
 
