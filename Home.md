@@ -6,6 +6,8 @@
 
 The plugin is in active development and new things will be added. Please [contact us]() if you have any questions or requests)
 
+**Please write me a good review on [Asset Store](https://www.assetstore.unity3d.com/en/#!/content/67473) if you like the plugin, it will help me to provide even more featues and better support!**
+
 ## Supported Features:
 
 1. [Default Dialogs](https://github.com/TarasOsiris/android-goodies-docs/wiki/1.-Default-Dialogs)
